@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: >-
+  If you refer to this repository, please use the metadata below. The code is
+  licensed Apache-2.0, except for eight generated verifier files under
+  GPL-3.0 (see NOTICE). The documentation under docs/ is licensed CC BY 4.0.
+title: "Conditional Sealing"
+type: software
+authors:
+  - family-names: Baltes
+    given-names: Simon
+repository-code: "https://github.com/simbal21/conditional-sealing"
+license: Apache-2.0
+version: 1.0.0-archive
+date-released: "2026-10-01"
+abstract: >-
+  Conditional Sealing is a research prototype built in spring 2026. In the
+  design, data is encrypted, the key is split between independent parties, and
+  the shares may only be released after a smart contract reports that an
+  agreed condition is met. The parts were built and tested separately, they
+  are not connected into a running service, and there has been no external
+  audit.
+keywords:
+  - conditional sealing
+  - threshold cryptography
+  - secret sharing
+  - data escrow
+  - smart contracts
